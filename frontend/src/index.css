@@ -6,6 +6,34 @@
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
+
+  /* Light mode colors */
+  --bg-base: #e0e5ec;
+  --bg-elevated: #e0e5ec;
+  --content-primary: #2d3748;
+  --content-secondary: #718096;
+  --theme-primary: #3b82f6;
+
+  /* Light mode neumorphic shadows */
+  --shadow-neu-raised: 8px 8px 16px #a3b1c6, -8px -8px 16px #ffffff;
+  --shadow-neu-raised-sm: 4px 4px 8px #a3b1c6, -4px -4px 8px #ffffff;
+  --shadow-neu-sunken: inset 4px 4px 8px #a3b1c6, inset -4px -4px 8px #ffffff;
+  --shadow-neu-sunken-subtle: inset 2px 2px 4px #a3b1c6, inset -2px -2px 4px #ffffff;
+}
+
+.dark {
+  /* Dark mode colors */
+  --bg-base: #1a202c;
+  --bg-elevated: #2d3748;
+  --content-primary: #f7fafc;
+  --content-secondary: #a0aec0;
+  --theme-primary: #60a5fa;
+
+  /* Dark mode neumorphic shadows */
+  --shadow-neu-raised: 8px 8px 16px #0f1419, -8px -8px 16px #252d3f;
+  --shadow-neu-raised-sm: 4px 4px 8px #0f1419, -4px -4px 8px #252d3f;
+  --shadow-neu-sunken: inset 4px 4px 8px #0f1419, inset -4px -4px 8px #252d3f;
+  --shadow-neu-sunken-subtle: inset 2px 2px 4px #0f1419, inset -2px -2px 4px #252d3f;
 }
 
 body {
